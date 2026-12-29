@@ -1,0 +1,16 @@
+services:
+  app:
+    build: .
+    ports: ["127.0.0.1:3000:3000"] # this computer only
+    environment:
+      LLM_URL: ${LLM_URL:-http://host.docker.internal:11434}
+      CHAT_MODEL: ${CHAT_MODEL:-qwen3.5:4b}
+      EBAY_CLIENT_ID: ${EBAY_CLIENT_ID:-}
+      EBAY_CLIENT_SECRET: ${EBAY_CLIENT_SECRET:-}
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    volumes:
+      - ${ARCHIVE_DIR:?Set ARCHIVE_DIR to the folder that contains lemon and charm}:/archive:ro
+      - data:/data
+    restart: unless-stopped
+volumes:
+  data:

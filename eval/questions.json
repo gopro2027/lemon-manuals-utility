@@ -1,0 +1,19 @@
+[
+  {"q": "1989 ae95 corolla alltrac front brake rotor part number", "expect": ["4351212440"]},
+  {"q": "1989 ae95 corolla alltrac rear differential fluid capacity", "expect": ["1.1"]},
+  {"q": "1989 ae95 corolla alltrac spark plug gap", "expect": ["0.031"]},
+  {"q": "1989 ae95 corolla alltrac spark plug torque", "expect": ["13"]},
+  {"q": "2010 tacoma 4wd 2.7 front axle hub nut torque", "expect": ["235"]},
+  {"q": "2010 tacoma 4wd 2.7 what does P0301 mean", "expect": ["misfire"]},
+  {"q": "1989 ae95 corolla alltrac how do I replace the front brake pads", "expect": ["caliper"]},
+  {"q": "1989 ae95 corolla alltrac minimum front brake pad thickness", "expect": ["1.0mm", "0.039"]},
+  {"q": "1989 ae95 corolla alltrac turbocharger boost pressure", "refuse": true},
+  {"q": "2010 tacoma 4wd 2.7 high voltage battery replacement cost", "refuse": true},
+  {"q": "1991 miata spark plug gap", "expect": ["1.0to1.1", "1.01.1", "1.0\u20131.1", "0.039"]},
+  {"q": "1998 civic ex coupe wheel nut torque", "expect": ["108nm", "80ft"]},
+  {"q": "1997 4runner sr5 4wd starter part number", "expect": ["281006205084", "281006203084"], "expectAll": true},
+  {"q": "2004 wrx sti timing belt replacement interval", "expect": ["105000", "105,000"], "forbid": "replacement interval is[^.]*(90|30),?000"},
+  {"q": "2004 wrx sti how often should I inspect the timing belt", "expect": ["30000", "30,000", "30months"], "forbid": "replac[^.]*(?<![\\d,])30[,]?000"},
+  {"q": "2010 tacoma 4wd 2.7 P0301 rough idle", "expect": ["misfire"]},
+  {"q": "2004 wrx sti P0420", "expect": ["catalyst", "catalytic"]}
+]
