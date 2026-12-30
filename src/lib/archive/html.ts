@@ -40,7 +40,7 @@ export function imageKey(src: string): { db: "lemon" | "charm"; key: string } | 
   let m = /^\/images25\/([^/]+)\/?$/.exec(src);
   if (m) return { db: "lemon", key: `image_${m[1]}` };
   m = /^\/images\/(.+?)\/?$/.exec(src);
-  return m ? { db: "charm", key: `${m[1]}/` } : null;
+  return m ? { db: "charm", key: `/${m[1]}/` } : null;
 }
 
 export function imageType(b: Uint8Array): string | null {

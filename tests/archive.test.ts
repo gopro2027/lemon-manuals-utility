@@ -121,7 +121,7 @@ describe("page HTML", () => {
     expect(htmlToText("<img src='/images/a/b/'>").navOnly).toBe(false);
   });
   it("maps image URLs for both databases", () => {
-    expect(imageKey("/images/IMP/asian/1/")).toEqual({ db: "charm", key: "IMP/asian/1/" });
+    expect(imageKey("/images/IMP/asian/1/")).toEqual({ db: "charm", key: "/IMP/asian/1/" });
     expect(imageKey("/images25/G1.PNG")).toEqual({ db: "lemon", key: "image_G1.PNG" });
     expect(imageKey("/icons/x.svg")).toBeNull();
   });
