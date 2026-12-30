@@ -12,7 +12,7 @@ This repository contains code only. It does not include or download any manuals.
 ## Set up on Windows
 
 1. Install [Node.js](https://nodejs.org) 22.15 or newer, and [Ollama](https://ollama.com) if you want written answers.
-2. Double-click `Start Manual Search.cmd`. The first run asks where your manuals are, then opens the app.
+2. Double-click `Start Manual Search.cmd`. The first run asks where your manuals are, then opens the app. It runs at http://127.0.0.1:3100; to use another port, change the number near the top of that file.
 
 ## Set up on macOS or Linux
 
@@ -23,7 +23,7 @@ npm run build
 npm start
 ```
 
-Then open http://127.0.0.1:3000.
+Then open http://127.0.0.1:3000. For another port, use `PORT=3100 npm start`.
 
 ## Set up with Docker
 
